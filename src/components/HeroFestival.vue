@@ -8,7 +8,7 @@ const cuentaAtras = ref({
   segundos: 0
 })
 
-const fechaFestival = new Date('2027-04-16T09:00:00')
+const fechaFestival = new Date('2027-04-16T17:00:00')
 
 let intervalo
 
