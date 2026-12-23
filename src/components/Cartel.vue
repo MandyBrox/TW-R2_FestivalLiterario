@@ -29,17 +29,17 @@ const participantes = [
         AUTORES CONFIRMADOS
       </h2>
 
-      <div class="flex flex-wrap justify-center items-center gap-x-6 gap-y-5">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-5 items-center">
 
         <span
           v-for="(participante, indice) in participantes"
           :key="participante"
           :class="[
             'font-black uppercase leading-tight text-center',
-            indice % 4 === 0 ? 'text-3xl md:text-5xl text-amber-50' :
+            indice % 4 === 0 ? 'text-2xl md:text-4xl text-amber-50' :
             indice % 4 === 1 ? 'text-2xl md:text-4xl text-orange-400' :
-            indice % 4 === 2 ? 'text-3xl md:text-4xl text-red-500' :
-            'text-xl md:text-3xl text-amber-200'
+            indice % 4 === 2 ? 'text-2xl md:text-4xl text-red-500' :
+            'text-xl md:text-4xl text-amber-200'
           ]"
         >
           {{ participante }}
