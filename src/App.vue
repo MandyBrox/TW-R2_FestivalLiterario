@@ -1,7 +1,9 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import NavBar from './components/NavBar.vue'
+import HeroFestival from './components/HeroFestival.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <NavBar />
+  <HeroFestival />
 </template>
