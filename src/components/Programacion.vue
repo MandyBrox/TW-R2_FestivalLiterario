@@ -80,7 +80,7 @@ const dias = [
 
     <div class="max-w-6xl mx-auto">
 
-      <h2 class="text-5xl md:text-6xl font-black text-center mb-12">
+      <h2 class="text-4xl md:text-6xl font-black text-center mb-12">
         PROGRAMACIÓN
       </h2>
 
