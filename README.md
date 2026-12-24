@@ -21,12 +21,12 @@ Para ejecutar el proyecto localmente:
 1. Clonar el repositorio:
 
    ```bash
-   git clone https://github.com/MandyBrox/TW-R2_FestivalLiterario
+   git clone https://github.com/MandyBrox/TW-V1_FestivalLiterario
    ```
 2. Entrar en la carpeta del proyecto:
 
    ```bash
-   cd TW-R2_FestivalLiterario
+   cd TW-V1_FestivalLiterario
    ```
 3. Instalar las dependencias:
 
